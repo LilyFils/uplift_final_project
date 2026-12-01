@@ -1,0 +1,41 @@
+{
+    "architecture": "S-learner",
+    "base_model": "CatBoostClassifier",
+    "feature_names": [
+        "recency",
+        "history_segment",
+        "history",
+        "mens",
+        "womens",
+        "zip_code",
+        "newbie",
+        "channel"
+    ],
+    "cat_features": [
+        "zip_code",
+        "channel"
+    ],
+    "hyperparameters": {
+        "iterations": 100,
+        "depth": 5,
+        "learning_rate": 0.0134918533245611,
+        "l2_leaf_reg": 1.256035346250966,
+        "random_seed": 42,
+        "verbose": false,
+        "thread_count": 4,
+        "allow_writing_files": false,
+        "random_strength": 1.7838411760826327,
+        "bagging_temperature": 2.9121377571219234,
+        "border_count": 254,
+        "bootstrap_type": "Bayesian"
+    },
+    "random_state": 42,
+    "train_size": 51200,
+    "test_size": 12800,
+    "cv_uplift_at_30": 0.04956968678889113,
+    "test_metrics": {
+        "Uplift AUC": 0.0253531695333487,
+        "Qini AUC": 0.0565195160124974,
+        "Uplift@30": 0.03575108152350656
+    }
+}
